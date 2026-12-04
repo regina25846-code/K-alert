@@ -1,7 +1,7 @@
 {
-  "version": "3.3.0",
-  "date": "2026-11-01",
-  "download": "https://regina25846-code.github.io/K-alert/K-Alert_v3.3.0.zip",
+  "version": "3.3.1",
+  "date": "2026-12-04",
+  "download": "https://regina25846-code.github.io/K-alert/K-Alert_v3.3.1.zip",
   "page": "https://regina25846-code.github.io/K-alert/",
-  "changelog": "알람 팝업 새 디자인, 차트에 지지·저항 선 자동 표시, 선 이름에 기준 거래소 표시"
+  "changelog": "상장폐지된 코인 알람 자동 정리"
 }
