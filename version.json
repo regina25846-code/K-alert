@@ -1,7 +1,7 @@
 {
-  "version": "3.3.1",
-  "date": "2026-12-04",
-  "download": "https://regina25846-code.github.io/K-alert/K-Alert_v3.3.1.zip",
+  "version": "3.3.2",
+  "date": "2026-12-23",
+  "download": "https://regina25846-code.github.io/K-alert/K-Alert_v3.3.2.zip",
   "page": "https://regina25846-code.github.io/K-alert/",
-  "changelog": "상장폐지된 코인 알람 자동 정리"
+  "changelog": "추세선 설정을 바꿀 때 잘못 울리던 문제 수정, 시세를 못 받는 코인이 있어도 다른 알람은 계속 확인"
 }
