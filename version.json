@@ -1,7 +1,7 @@
 {
-  "version": "3.3.3",
+  "version": "3.3.4",
   "date": "2026-12-25",
-  "download": "https://regina25846-code.github.io/K-alert/K-Alert_v3.3.3.zip",
+  "download": "https://regina25846-code.github.io/K-alert/K-Alert_v3.3.4.zip",
   "page": "https://regina25846-code.github.io/K-alert/",
-  "changelog": "시세를 못 받는 코인이 여러 개 있어도 다른 알람과 현재가는 계속 확인, 시세를 못 받는 코인 안내 표시, 업데이트 뒤 추세선 알람이 한 번 더 울리던 문제 수정"
+  "changelog": "알람 소리를 새로 바꾸고 오를 때와 내릴 때 다른 소리로 알려줌, 타다·마림바·물방울·하프 등 여섯 가지 중에 선택, 쓰던 볼륨과 조용히 설정은 그대로 유지"
 }
