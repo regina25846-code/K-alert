@@ -1,7 +1,7 @@
 {
-  "version": "3.3.2",
-  "date": "2026-12-23",
-  "download": "https://regina25846-code.github.io/K-alert/K-Alert_v3.3.2.zip",
+  "version": "3.3.3",
+  "date": "2026-12-25",
+  "download": "https://regina25846-code.github.io/K-alert/K-Alert_v3.3.3.zip",
   "page": "https://regina25846-code.github.io/K-alert/",
-  "changelog": "추세선 설정을 바꿀 때 잘못 울리던 문제 수정, 시세를 못 받는 코인이 있어도 다른 알람은 계속 확인"
+  "changelog": "시세를 못 받는 코인이 여러 개 있어도 다른 알람과 현재가는 계속 확인, 시세를 못 받는 코인 안내 표시, 업데이트 뒤 추세선 알람이 한 번 더 울리던 문제 수정"
 }
